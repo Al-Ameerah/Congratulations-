@@ -139,12 +139,7 @@ h1 em{font-style:italic;color:var(--gold);font-weight:400;font-size:1.08em}
 <script>
 (function(){
 var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var stanzas=[
-["<span class='cg'>Congratulations</span>, dear,","","But first and foremost, <span class='cg'>congratulations</span>","for being the person you are,","for possessing a character","so rare, and a heart so soft","That makes me question","How much more tenderness","Could a heart possess!"],
-["<span class='cg'>Congratulations</span>, love,","","For your light illuminates","Right from within you to the","Soul of the people that surround","You, or simply glimpse From","a little afar."],
-["<span class='cg'>Congratulations</span>,","","For you’ve build a personality","That never seize to amaze us","And make us wonder, how much","Effort must have gone through","Such a polished soul."],
-["<span class='cg'>Congratulations</span> today","","For such a milestone, and how much","More emphasis I want to make","To let you know that you’re worth","The stage, the accomplishment, and","To be celebrated by one and all."],
-["In my little world, you’re a soul,","deeply loved, and cherished,","just so you know!"]];
+var stanzas=[["<span class='cg'>Congratulations</span>, dear.", "", "But first and foremost, <span class='cg'>congratulations</span>", "for being the person you are,", "for possessing a character", "so rare, and a heart so soft", "that it makes me wonder:", "how much more tenderness", "could a heart possibly possess?"], ["<span class='cg'>Congratulations</span>, love.", "", "For your light illuminates", "from somewhere deep within you,", "reaching the souls of those around you,", "even those who have only ever", "glimpsed you from afar."], ["<span class='cg'>Congratulations</span>,", "", "for building a personality", "that never ceases to amaze us,", "and leaves us wondering", "how much care, how much intention,", "must have gone into", "such a beautifully polished soul."], ["<span class='cg'>Congratulations</span>, today,", "", "for this remarkable milestone.", "But how much more must I emphasise", "that you are worthy of this stage,", "this accomplishment,", "and every bit of celebration", "that comes your way?"], ["In my little world,", "you are a soul deeply loved", "and dearly cherished.", "Just so you know."]];
 var poem=document.getElementById('poem');
 stanzas.forEach(function(s,i){
 var sec=document.createElement('section');sec.id='p'+(i+1);sec.dataset.ch='Chapter three';if(i===1||i===3)sec.className='deep';
